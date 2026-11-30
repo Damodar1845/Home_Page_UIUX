@@ -1,5 +1,7 @@
 import { Link } from "react-router";
 import { projects } from "../data/projects";
+import checkedOutToday from "../../assets/checked-out/s02-today.jpg";
+import checkedOutSeats from "../../assets/checked-out/s06-seats.jpg";
 
 
 export default function Page2() {
@@ -68,6 +70,46 @@ export default function Page2() {
               </div>
             </div>
           </div>
+        </div>
+
+        {/* UI/UX Case Study */}
+        <div className="space-y-6 mb-16">
+          <h2 className="font-['Inter:Bold',sans-serif] text-[32px] text-white mb-6">
+            UI/UX Case Study
+          </h2>
+          <Link
+            to="/checked-out"
+            className="group relative grid md:grid-cols-[1.3fr_1fr] gap-8 overflow-hidden bg-[rgba(255,255,255,0.05)] border border-[rgba(255,255,255,0.2)] rounded-lg p-6 md:p-10 hover:border-[#05c725] hover:bg-[rgba(5,199,37,0.05)] transition-all duration-300"
+          >
+            <div className="flex flex-col justify-center">
+              <p className="font-['Inter:Medium',sans-serif] text-[12px] tracking-[2.8px] uppercase text-[#00d4ff] mb-3">
+                Group project · SPIT library
+              </p>
+              <h3 className="font-['Inter:Bold',sans-serif] text-[32px] md:text-[40px] text-white group-hover:text-[#05c725] transition-colors mb-4">
+                Checked Out
+              </h3>
+              <p className="font-['Inter:Regular',sans-serif] text-[15px] leading-[26px] text-[#05c725] mb-6">
+                One library app for book search, live seats, e-resources and staff. Built on an observation journal, 3 interviews, a 21-student survey and a cultural probe, then taken through epics, flows, Figma hi-fi and a design token system.
+              </p>
+              <div className="flex flex-wrap gap-2 mb-6">
+                {["User Research", "Cultural Probe", "Figma", "Design System"].map((t) => (
+                  <span key={t} className="px-3 py-1 bg-[rgba(255,255,255,0.1)] border border-[rgba(255,255,255,0.3)] rounded-full text-[12px] text-[#05c725]">
+                    {t}
+                  </span>
+                ))}
+              </div>
+              <div className="flex items-center gap-2 text-[#05c725] group-hover:translate-x-1 transition-transform">
+                <span className="text-sm font-['Inter:Medium',sans-serif]">Read the case study</span>
+                <svg className="size-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                  <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 5l7 7-7 7" />
+                </svg>
+              </div>
+            </div>
+            <div className="flex justify-center items-end gap-4">
+              <img src={checkedOutToday} alt="Checked Out app, Today screen" className="w-36 md:w-44 rounded-[20px] border-4 border-[#1a1a1a] -rotate-3 group-hover:rotate-0 transition-transform duration-500" />
+              <img src={checkedOutSeats} alt="Checked Out app, Seats screen" className="w-32 md:w-40 rounded-[20px] border-4 border-[#1a1a1a] rotate-3 group-hover:rotate-0 transition-transform duration-500 mb-6" />
+            </div>
+          </Link>
         </div>
 
         {/* Projects Highlight Section */}
