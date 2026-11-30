@@ -129,14 +129,6 @@ function Hero() {
             </div>
           </div>
         </div>
-
-        {/* Scroll Indicator */}
-        <div className="hidden md:flex flex-col items-center gap-2 mt-12 lg:mt-0">
-          <p className="font-['Inter:Regular',sans-serif] text-[#ebeaea] text-xs tracking-widest uppercase">
-            Scroll
-          </p>
-          <div className="bg-[#ebeaea] w-px h-12" />
-        </div>
       </div>
     </div>
   );

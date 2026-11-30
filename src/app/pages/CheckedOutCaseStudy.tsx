@@ -245,6 +245,11 @@ export default function CheckedOutCaseStudy() {
 
   useEffect(() => {
     window.scrollTo(0, 0);
+    const prev = document.title;
+    document.title = "Checked Out · UI/UX Case Study | Damodar Kamath";
+    return () => {
+      document.title = prev;
+    };
   }, []);
 
   useEffect(() => {
